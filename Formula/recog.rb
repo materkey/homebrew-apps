@@ -1,9 +1,9 @@
 class Recog < Formula
   desc "Live Russian conference transcription"
   homepage "https://github.com/materkey/recog"
-  url "https://github.com/materkey/recog/releases/download/v0.7.0/recog-v0.7.0-macos-arm64.tar.gz"
-  version "0.7.0"
-  sha256 "681680915d697cd4f3e24145ef1089fdd8d4fba3ffcb6033dba45589b9d80490"
+  url "https://github.com/materkey/recog/releases/download/v0.7.1/recog-v0.7.1-macos-arm64.tar.gz"
+  version "0.7.1"
+  sha256 "60532110422804bd3e36da0b90edd9177e522e6cc8da05266e114cec0a740849"
   license "MIT"
   depends_on arch: :arm64
   depends_on macos: :ventura

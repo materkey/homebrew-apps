@@ -23,3 +23,13 @@ recog setup
 If Homebrew reports an untrusted tap, run `brew trust --formula materkey/apps/recog`
 and repeat the install. This grants trust to the Recog formula only.
 Run `recog update` for subsequent updates.
+
+## ccs
+
+[ccs](https://github.com/materkey/ccfullsearch) searches and browses Claude Code, Claude Desktop, Codex and Opencode session history from the terminal.
+
+```sh
+brew install materkey/apps/ccs
+```
+
+Update with `brew upgrade materkey/apps/ccs`. Installs from the older tap, `brew install materkey/ccs/ccs`, keep working and get the same releases; update those with `brew upgrade materkey/ccs/ccs`. With both taps added, use the full name: `brew upgrade ccs` is ambiguous.
